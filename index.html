@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lexivoy Quest: Word Harbor</title>
+  <meta name="description" content="Official introduction page for Lexivoy Quest: Word Harbor, an offline solo word puzzle for iPhone.">
+  <style>
+    :root {
+      --bg: #123523;
+      --bg-soft: #1f5b3a;
+      --panel: rgba(33, 78, 53, 0.92);
+      --panel-border: rgba(139, 211, 159, 0.35);
+      --text: #fff7d6;
+      --muted: #d9f0dc;
+      --accent: #f3ce61;
+      --accent-dark: #234b34;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(59, 125, 82, 0.28), transparent 24rem),
+        radial-gradient(circle at 82% 72%, rgba(83, 148, 100, 0.20), transparent 28rem),
+        linear-gradient(180deg, var(--bg-soft), var(--bg));
+      min-height: 100vh;
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 56px;
+    }
+
+    .hero,
+    .section {
+      background: var(--panel);
+      border: 2px solid var(--panel-border);
+      border-radius: 28px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+    }
+
+    .hero {
+      padding: 40px 28px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      font-size: 14px;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 5vw, 4.1rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+    }
+
+    .tagline {
+      max-width: 780px;
+      margin: 18px auto 0;
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 22px;
+    }
+
+    .section {
+      padding: 24px;
+    }
+
+    .section h2 {
+      margin: 0 0 12px;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section p,
+    .section li {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .gallery {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+    }
+
+    .shot {
+      background: rgba(12, 32, 22, 0.48);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      padding: 12px;
+    }
+
+    .shot img {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+    }
+
+    .shot span {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .cta {
+      margin-top: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 220px;
+      padding: 15px 24px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .footer {
+      margin-top: 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 760px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Solo Word Board</p>
+      <h1>Lexivoy Quest: Word Harbor</h1>
+      <p class="tagline">
+        A polished offline word puzzle with quick rounds, clean board design, and satisfying level-by-level progress across 50 handcrafted solo challenges.
+      </p>
+      <a class="cta" href="privacy.html">Read Privacy Policy</a>
+    </section>
+
+    <section class="grid" aria-label="Game overview">
+      <article class="section">
+        <h2>What It Is</h2>
+        <p>
+          Lexivoy Quest: Word Harbor is a portrait-first iPhone word game built for short, focused sessions. Build words from a small letter set, solve the board, and move through increasingly challenging stages at your own pace.
+        </p>
+      </article>
+      <article class="section">
+        <h2>Highlights</h2>
+        <ul>
+          <li>50 progressive solo word boards</li>
+          <li>Offline-friendly gameplay</li>
+          <li>Star-based completion goals</li>
+          <li>Saved progress across sessions</li>
+          <li>Music and sound effect toggles</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section" style="margin-top: 22px;">
+      <h2>Gameplay Feel</h2>
+      <p>
+        The game aims for a calm, readable, and premium board-game mood. Each board starts simple and grows a little more demanding, giving players a steady rhythm of success, replayability, and skill-building without overwhelming complexity.
+      </p>
+    </section>
+
+    <section class="gallery" aria-label="Screenshots">
+      <figure class="shot">
+        <img src="appstore_assets/iphone65/01-home-1284x2778.png" alt="Home screen">
+        <span>Home screen and progression overview</span>
+      </figure>
+      <figure class="shot">
+        <img src="appstore_assets/iphone65/02-board-01-1284x2778.png" alt="Board 01 gameplay">
+        <span>Easy onboarding board</span>
+      </figure>
+      <figure class="shot">
+        <img src="appstore_assets/iphone65/03-board-07-1284x2778.png" alt="Board 07 gameplay">
+        <span>Mid-early 4-letter challenge</span>
+      </figure>
+      <figure class="shot">
+        <img src="appstore_assets/iphone65/04-board-08-1284x2778.png" alt="Board 08 gameplay">
+        <span>Expanded 5-letter puzzle layout</span>
+      </figure>
+      <figure class="shot">
+        <img src="appstore_assets/iphone65/05-board-09-1284x2778.png" alt="Board 09 gameplay">
+        <span>More advanced solo word solving</span>
+      </figure>
+    </section>
+
+    <p class="footer">
+      Lexivoy Quest: Word Harbor is designed for iPhone and presented in full-screen portrait mode.
+    </p>
+  </main>
+</body>
+</html>
